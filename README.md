@@ -50,7 +50,7 @@ The main focus at this point is defining its direction, organizing ideas, and es
 - [x] Define the project's main goals.
 - [ ] Establish the initial project structure.
 - [ ] Implement the first utilities.
-- [ ] Add documentation and usage examples.
+- [x] Add documentation and usage examples.
 - [ ] Improve usability and performance.
 
 ## 🤝 Feedback
