@@ -48,7 +48,6 @@ The main focus at this point is defining its direction, organizing ideas, and es
 
 - [x] Create the initial repository.
 - [x] Define the project's main goals.
-- [ ] Establish the initial project structure.
 - [ ] Implement the first utilities.
 - [x] Add documentation and usage examples.
 - [ ] Improve usability and performance.
