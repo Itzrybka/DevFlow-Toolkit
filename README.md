@@ -61,4 +61,4 @@ The goal is to create something genuinely useful for developers and improve it o
 
 ---
 
-*Built independently, with a focus on making development a little easier.*
+*Built independently, with a focus on making development a little easier :).* 
